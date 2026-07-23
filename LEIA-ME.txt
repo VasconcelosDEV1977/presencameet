@@ -1,0 +1,16 @@
+Meet Lista de Presença — versão 1.1.3 ajustada
+
+Correções aplicadas:
+- remove avisos como “Others might still see your full video” da lista;
+- a contagem considera somente participantes reais;
+- a mesma filtragem é aplicada à tabela, CSV e área de transferência;
+- mantém os bloqueios de microfone, câmera, vídeo, som e áudio;
+- mantém a captura de emails e o botão Pessoas.
+
+A contagem não usa n - 1 de forma cega: o registro falso é removido na origem.
+
+Instalação:
+1. Copie estes arquivos sobre os arquivos da sua extensão.
+2. Mantenha a pasta icons/ já existente no projeto.
+3. Abra chrome://extensions e clique em Recarregar.
+4. Atualize a aba do Google Meet.
